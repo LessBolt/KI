@@ -1,0 +1,181 @@
+======================================================================
+TEST RESULTATER: RAG RETRIEVER
+======================================================================
+
+
+======================================================================
+TEST 1: Hvem kan klage til tilsynsmyndigheden?
+======================================================================
+
+======================================================================
+RETRIEVAL RESULTAT
+======================================================================
+Query: "Hvem kan klage til tilsynsmyndigheden?"
+Top-3 chunks:
+
+----------------------------------------------------------------------
+CHUNK 1 | § 39 | Score: 0.759
+----------------------------------------------------------------------
+Afsnit VII: Retsmidler, ansvar, sanktioner og afsluttende bestemmelser
+Kapitel 12: Retsmidler, ansvar og sanktioner
+
+§ 39
+
+Stk. 2. Tilsynsmyndighedernes afgørelser, undladelser af at behandle en klage fra en registreret eller 
+manglende underretning kan af den registrerede eller dennes repræsentant indbringes for domstolene i den 
+borgerlige retsplejes former, jf. databeskyttelsesforordningens artikel 78.
+
+Stk. 3. Den registrerede eller dennes repræsentant kan indbringe spørgsmål om dataansvarliges og 
+databehandleres overholdelse af denne lov for domstolene i den borgerlige retsplejes former, jf. databe-
+skyttelsesforordningens artikel 79.
+
+----------------------------------------------------------------------
+CHUNK 2 | § 30 | Score: 0.729
+----------------------------------------------------------------------
+Afsnit VI: Uafhængige tilsynsmyndigheder
+Kapitel 10: Datatilsynet
+
+§ 30
+
+Stk. 2. Datatilsynet kan indbringe spørgsmål om overtrædelser af denne lov og databeskyttelsesforord-
+ningen for retten i den borgerlige retsplejes former.
+
+----------------------------------------------------------------------
+CHUNK 3 | § 38 | Score: 0.722
+----------------------------------------------------------------------
+Afsnit VI: Uafhængige tilsynsmyndigheder
+Kapitel 11: Tilsyn med domstolene
+
+§ 38
+
+Stk. 1. #### stk. 1
+For Domstolsstyrelsens udøvelse af tilsyn i henhold til § 37 gælder bestemmelserne i §§ 29 og 
+34. Domstolsstyrelsens afgørelser er endelige.
+
+
+# Afsnit VII Retsmidler, ansvar, sanktioner og afsluttende bestemmelser
+## Kapitel 12 Retsmidler, ansvar og sanktioner
+
+======================================================================
+
+
+======================================================================
+TEST 2: Hvilke betingelser skal være til stede før behandling af personoplysninger må finde sted?
+======================================================================
+
+======================================================================
+RETRIEVAL RESULTAT
+======================================================================
+Query: "Hvilke betingelser skal være til stede før behandling af personoplysninger må finde sted?"
+Top-3 chunks:
+
+----------------------------------------------------------------------
+CHUNK 1 | § 47 | Score: 0.797
+----------------------------------------------------------------------
+Afsnit VII: Retsmidler, ansvar, sanktioner og afsluttende bestemmelser
+Kapitel 13: Afsluttende bestemmelser
+
+§ 47
+
+Stk. 1. #### stk. 1
+For behandlinger, hvortil der inden lovens ikrafttræden er opnået tilladelse efter § 50, stk. 1, nr. 2, 
+3 og 5, i lov nr. 429 af 31. maj 2000 om behandling af personoplysninger som ændret senest ved lov nr. 
+426 af 3. maj 2017, gælder tilladelsen efter denne lovs ikrafttræden, indtil den erstattes af en ny tilladelse 
+efter lovens § 26, stk. 1.
+
+----------------------------------------------------------------------
+CHUNK 2 | § 6 | Score: 0.796
+----------------------------------------------------------------------
+Afsnit II: Behandlingsregler
+Kapitel 3: Behandling af oplysninger
+
+§ 6
+
+Stk. 2. Finder databeskyttelsesforordningens artikel 6, stk. 1, litra a, anvendelse i forbindelse med udbud 
+af informationssamfundstjenester direkte til børn, er behandling af personoplysninger om et barn lovlig, 
+hvis barnet er mindst 13 år.
+
+Stk. 3. Er barnet under 13 år, er behandling kun lovlig, hvis og i det omfang samtykke gives eller 
+godkendes af indehaveren af forældremyndigheden over barnet.
+
+----------------------------------------------------------------------
+CHUNK 3 | § 12 | Score: 0.790
+----------------------------------------------------------------------
+Afsnit II: Behandlingsregler
+Kapitel 3: Behandling af oplysninger
+
+§ 12
+
+Stk. 2. Behandling af oplysninger som nævnt i stk. 1 må også finde sted, hvis behandlingen er 
+nødvendig for, at den dataansvarlige eller en tredjemand kan forfølge en legitim interesse, som udspringer 
+af anden lovgivning eller kollektive overenskomster, medmindre den registreredes interesser eller grund-
+læggende rettigheder og frihedsrettigheder går forud herfor.
+
+Stk. 3. Behandling af personoplysninger i ansættelsesforhold kan finde sted på baggrund af den registre-
+redes samtykke i overensstemmelse med artikel 7 i databeskyttelsesforordningen.
+
+======================================================================
+
+
+======================================================================
+TEST 3: Hvornår skal databeskyttelsesforordningen ikke anvendes?
+======================================================================
+
+======================================================================
+RETRIEVAL RESULTAT
+======================================================================
+Query: "Hvornår skal databeskyttelsesforordningen ikke anvendes?"
+Top-3 chunks:
+
+----------------------------------------------------------------------
+CHUNK 1 | § 1 | Score: 0.793
+----------------------------------------------------------------------
+Afsnit I: Indledende bestemmelser
+Kapitel 1: Lovens materielle anvendelsesområde
+
+§ 1
+
+Stk. 2. Loven og databeskyttelsesforordningen gælder for al behandling af personoplysninger, der helt 
+eller delvis foretages ved hjælp af automatisk databehandling, og for anden ikkeautomatisk behandling 
+af personoplysninger, der er eller vil blive indeholdt i et register. Loven og databeskyttelsesforordningen 
+gælder dog ikke i de tilfælde, der er nævnt i databeskyttelsesforordningens artikel 2, stk. 2, litra b-d, og 
+lovens § 3.
+
+Stk. 3. Regler om behandling af personoplysninger i anden lovgivning, som ligger inden for databeskyt-
+telsesforordningens rammer for særregler om behandling af personoplysninger, går forud for reglerne i 
+denne lov.
+
+----------------------------------------------------------------------
+CHUNK 2 | § 31 | Score: 0.780
+----------------------------------------------------------------------
+Afsnit VI: Uafhængige tilsynsmyndigheder
+Kapitel 10: Datatilsynet
+
+§ 31
+
+Stk. 1. #### stk. 1
+Er der ikke vedtaget en afgørelse om tilstrækkeligheden af beskyttelsesniveauet efter artikel 45 
+i databeskyttelsesforordningen, kan Datatilsynet i særlige tilfælde forbyde, begrænse eller suspendere 
+overførsel af særlige kategorier af oplysninger omfattet af databeskyttelsesforordningens artikel 9, stk. 1, 
+til et tredjeland eller en international organisation.
+
+----------------------------------------------------------------------
+CHUNK 3 | § 23 | Score: 0.777
+----------------------------------------------------------------------
+Afsnit III: Registreredes rettigheder
+Kapitel 6: Begrænsninger i registreredes rettigheder
+
+§ 23
+
+Stk. 1. #### stk. 1
+Oplysningspligten efter databeskyttelsesforordningens artikel 13, stk. 3, og artikel 14, stk. 4, 
+finder ikke anvendelse, når offentlige myndigheder viderebehandler personoplysningerne til et andet 
+formål end det, hvortil de er indsamlet, og viderebehandlingen sker på baggrund af regler fastsat efter 
+lovens § 5, stk. 3. 1. pkt. finder ikke anvendelse, når formålet er sammenstilling eller samkøring af 
+personoplysninger i kontroløjemed.
+
+
+# Afsnit IV Supplerende bestemmelser til databeskyttelsesforordningens kapitel IV
+## Kapitel 7 Tavshedspligt for databeskyttelsesrådgivere
+
+======================================================================
